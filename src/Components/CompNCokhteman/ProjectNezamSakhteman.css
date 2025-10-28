@@ -1,0 +1,49 @@
+*{
+  margin: 0;
+  padding: 0;
+  direction:rtl;
+}
+.project-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  background-color: #f9fafb;
+  font-family: "Vazirmatn", sans-serif;
+  height: 100vh;
+  overflow: auto;
+
+}
+
+/* 🗺️ نقشه */
+.map-view {
+  /* flex: 1; */
+  height: 30vh;
+  /* min-height: px; */
+  overflow: hidden;
+}
+
+/* 📊 جدول */
+.table-view {
+  /* flex: 1; */
+  max-height: 30vh;
+  min-height: 10vh;
+  overflow-y: auto;
+}
+/* 📍بخش مدیریت داده‌ها */
+.data-management {
+  /* flex : 2; */
+  min-height: 80px;
+  max-height: 30vh;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 1rem;
+}
+
+/* ℹ️ جزئیات پروژه */
+.project-details {
+  /* min-height: 150px; */
+  border-top: 2px solid #ddd;
+  padding-top: 1rem;
+}
